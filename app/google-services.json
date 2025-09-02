@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "653306712800",
+    "project_id": "skincareappkotlin",
+    "storage_bucket": "skincareappkotlin.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:653306712800:android:94e3f83953e5c9234b3685",
+        "android_client_info": {
+          "package_name": "com.example.skincareappkotlin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNN1LRwcwH_3Uu0Db5lojRTbNmpqtz2ws"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
