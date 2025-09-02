@@ -23,6 +23,7 @@ git clone https://github.com/your-Fahimasyed/Nyora.git
 
 POWERPOINT PRESENTATION:
 For the complete documentation with all screenshots, refer: [NYORAppt.pptx](./NYORAppt.pptx)
+
 DOCUMENTATION:
 Full documentation with detailed features and screenshots is available here:  [nyoradoc.doc](./nyoradoc.docx)
 
