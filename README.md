@@ -16,7 +16,7 @@ TECH STACK:
   
 INSTALLATION:
 1. Clone this repository:
-git clone https://github.com/your-username/Nyora.git
+git clone https://github.com/your-Fahimasyed/Nyora.git
 3. Open the project in Android Studio.
 4. Let Gradle sync and build the project.
 5. Run the app on an emulator or a physical device.
