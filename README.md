@@ -22,9 +22,9 @@ git clone https://github.com/your-Fahimasyed/Nyora.git
 5. Run the app on an emulator or a physical device.
 
 POWERPOINT PRESENTATION:
-(For the complete documentation with all screenshots, see NYORAppt.pptx)
+For the complete documentation with all screenshots, refer: [NYORAppt.pptx](./NYORAppt.pptx)
 DOCUMENTATION:
-Full documentation with detailed features and screenshots is available here:  nyoradoc.docx
+Full documentation with detailed features and screenshots is available here:  [nyoradoc.doc](./nyoradoc.docx)
 
 AUTHOR:
 Fahima syed
